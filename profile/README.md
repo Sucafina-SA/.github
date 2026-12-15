@@ -3,8 +3,8 @@
 [![Website](https://img.shields.io/badge/Website-Sucafina-blue?style=flat-square)](https://sucafina.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Sucafina-blue?style=flat-square&logo=linkedin)](https://www.linkedin.com/company/sucafina/)
 
-Welcome to the official GitHub organization for **Sucafina**. Here we host our work within our research team.
-Note that this is accessible solely from within the organization.
+Welcome to the official GitHub organization for **Sucafina**. Here we host the work of our research team.
+Our repositories are private. Members: sign in to see the member guide on this page.
 
 ## 🚀 About Us
 

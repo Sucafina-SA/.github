@@ -7,7 +7,8 @@ engineering lead directly.
 
 ## Secrets
 
-`gitleaks` runs as a pre-commit hook in every repo. If it fires:
+`gitleaks` runs as a pre-commit hook in every repo, and again in CI over the
+whole tree. If it fires:
 
 | Case | Action |
 | --- | --- |
