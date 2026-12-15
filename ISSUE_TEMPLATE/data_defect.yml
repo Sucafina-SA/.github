@@ -11,7 +11,7 @@ body:
     id: repo
     attributes:
       label: Repo and table
-      placeholder: dumbo / dumbo_long
+      placeholder: repo-name / table_name
     validations:
       required: true
   - type: textarea
@@ -20,7 +20,7 @@ body:
       label: Expected vs observed
       description: State both, with the delta, and say where "expected" comes from.
       placeholder: |
-        expected  4,348 rows across 2,174 sessions (KC baseline, docs/.../A1_result.md)
+        expected  4,348 rows across 2,174 sessions (baseline: link the result file)
         observed  4,201 rows across 2,174 sessions
         delta     -147 rows, all in 2019
     validations:

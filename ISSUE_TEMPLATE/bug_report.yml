@@ -26,4 +26,4 @@ body:
     id: env
     attributes:
       label: OS and uv version
-      placeholder: Windows 11, uv 0.5.x
+      placeholder: "Windows 11, uv 0.x.y (uv --version)"
